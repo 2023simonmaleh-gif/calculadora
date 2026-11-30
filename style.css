@@ -1,0 +1,186 @@
+:root {
+    --bg-pagina: #0f172a;
+    --bg-calc: #1e293b;
+    --bg-pantalla: #0b1120;
+    --borde-calc: #334155;
+    --btn-num: #334155;
+    --btn-num-hover: #475569;
+    --btn-func: #1e3a5f;
+    --btn-func-hover: #254b7c;
+    --btn-op: #0f766e;
+    --btn-op-hover: #115e59;
+    --btn-ac: #dc2626;
+    --btn-ac-hover: #b91c1c;
+    --btn-igual: #10b981;
+    --btn-igual-hover: #059669;
+    --texto-blanco: #f8fafc;
+    --texto-gris: #94a3b8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: radial-gradient(circle at center, #1e293b, var(--bg-pagina));
+    color: var(--texto-blanco);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.calculadora {
+    width: 100%;
+    max-width: 390px;
+    background-color: var(--bg-calc);
+    border: 2px solid var(--borde-calc);
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.header-calc {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--texto-gris);
+}
+
+.modo-badge {
+    background-color: var(--bg-pantalla);
+    color: var(--btn-igual);
+    padding: 3px 8px;
+    border-radius: 6px;
+    border: 1px solid var(--borde-calc);
+}
+
+/* Pantalla */
+.pantalla {
+    background-color: var(--bg-pantalla);
+    border: 2px solid var(--borde-calc);
+    border-radius: 16px;
+    padding: 16px;
+    text-align: right;
+    min-height: 96px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.expresion {
+    font-size: 1rem;
+    color: var(--texto-gris);
+    min-height: 24px;
+    word-break: break-all;
+}
+
+.resultado {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--texto-blanco);
+    word-break: break-all;
+}
+
+.resultado.error {
+    color: #f87171;
+    font-size: 1.35rem;
+}
+
+/* Grillas de botones */
+.teclado-cientifico,
+.teclado-basico {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.btn {
+    border: none;
+    border-radius: 12px;
+    padding: 13px 6px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--texto-blanco);
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.15s ease;
+    user-select: none;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn.func {
+    background-color: var(--btn-func);
+    font-size: 0.9rem;
+    color: #93c5fd;
+}
+
+.btn.func:hover {
+    background-color: var(--btn-func-hover);
+}
+
+.btn.num {
+    background-color: var(--btn-num);
+    font-size: 1.1rem;
+}
+
+.btn.num:hover {
+    background-color: var(--btn-num-hover);
+}
+
+.btn.op {
+    background-color: var(--btn-op);
+    font-size: 1.15rem;
+}
+
+.btn.op:hover {
+    background-color: var(--btn-op-hover);
+}
+
+.btn.accion {
+    background-color: #475569;
+    font-size: 0.85rem;
+}
+
+.btn.accion:hover {
+    background-color: #64748b;
+}
+
+.btn.accion-peligro {
+    background-color: var(--btn-ac);
+    font-size: 0.85rem;
+}
+
+.btn.accion-peligro:hover {
+    background-color: var(--btn-ac-hover);
+}
+
+.btn.cero {
+    grid-column: span 2;
+}
+
+.btn.igual {
+    grid-column: span 2;
+    background-color: var(--btn-igual);
+    color: #064e3b;
+    font-size: 1.25rem;
+    font-weight: 900;
+}
+
+.btn.igual:hover {
+    background-color: var(--btn-igual-hover);
+    color: #ffffff;
+}
