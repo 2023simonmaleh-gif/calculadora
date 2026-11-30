@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Científica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculadora">
+        <header class="header-calc">
+            <span>CALCULADORA CIENTÍFICA</span>
+            <span class="modo-badge">DEG</span>
+        </header>
+
+        <!-- Pantalla de doble línea -->
+        <section class="pantalla" aria-live="polite">
+            <div id="expresion" class="expresion"></div>
+            <div id="resultado" class="resultado">0</div>
+        </section>
+
+        <!-- Teclado científico -->
+        <section class="teclado-cientifico">
+            <button type="button" class="btn func" data-valor="sin(">sin</button>
+            <button type="button" class="btn func" data-valor="cos(">cos</button>
+            <button type="button" class="btn func" data-valor="tan(">tan</button>
+            <button type="button" class="btn func" data-valor="log(">log</button>
+            <button type="button" class="btn func" data-valor="ln(">ln</button>
+
+            <button type="button" class="btn func" data-valor="√(">√</button>
+            <button type="button" class="btn func" data-valor="^">x^y</button>
+            <button type="button" class="btn func" data-valor="π">π</button>
+            <button type="button" class="btn func" data-valor="(">(</button>
+            <button type="button" class="btn func" data-valor=")">)</button>
+        </section>
+
+        <!-- Teclado numérico y operaciones básicas -->
+        <section class="teclado-basico">
+            <button type="button" class="btn num" data-valor="7">7</button>
+            <button type="button" class="btn num" data-valor="8">8</button>
+            <button type="button" class="btn num" data-valor="9">9</button>
+            <button type="button" class="btn accion" id="btn-del">DEL</button>
+            <button type="button" class="btn accion-peligro" id="btn-ac">AC</button>
+
+            <button type="button" class="btn num" data-valor="4">4</button>
+            <button type="button" class="btn num" data-valor="5">5</button>
+            <button type="button" class="btn num" data-valor="6">6</button>
+            <button type="button" class="btn op" data-valor="×">×</button>
+            <button type="button" class="btn op" data-valor="÷">÷</button>
+
+            <button type="button" class="btn num" data-valor="1">1</button>
+            <button type="button" class="btn num" data-valor="2">2</button>
+            <button type="button" class="btn num" data-valor="3">3</button>
+            <button type="button" class="btn op" data-valor="+">+</button>
+            <button type="button" class="btn op" data-valor="-">-</button>
+
+            <button type="button" class="btn num cero" data-valor="0">0</button>
+            <button type="button" class="btn num" data-valor=".">.</button>
+            <button type="button" class="btn igual" id="btn-igual">=</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
